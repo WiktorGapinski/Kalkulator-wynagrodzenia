@@ -1,0 +1,75 @@
+﻿<Window x:Class="desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kalkulator i Rejestr Wynagrodzeń" Height="650" Width="850">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Kalkulator i Rejestr Wynagrodzeń"
+                   FontSize="22" FontWeight="Bold" HorizontalAlignment="Center"/>
+        <TextBlock Grid.Row="1" Text="Kalkulator Wynagrodzeń - Autor: 12345678901"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="260"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Grid.Column="0" Header="Dane Wejściowe" Margin="0,0,10,0">
+                <StackPanel Margin="5">
+                    <GroupBox Header="Wynagrodzenie brutto w PLN">
+                        <TextBox x:Name="txtBrutto" Text="5000,00" Margin="5"/>
+                    </GroupBox>
+
+                    <GroupBox Header="Rodzaj Umowy" Margin="0,10,0,0">
+                        <StackPanel Margin="5">
+                            <RadioButton x:Name="rbPraca" Content="Umowa o pracę" IsChecked="True"/>
+                            <RadioButton x:Name="rbZlecenie" Content="Umowa zlecenie" Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <CheckBox x:Name="chkUlga" Content="Ulga dla młodych &lt; 26 lat" Margin="0,15,0,0"/>
+
+                    <Button x:Name="btnOblicz" Content="OBLICZ I ZAPISZ"
+                            Margin="0,20,0,0" Height="50"
+                            Background="#0078D7" Foreground="White"
+                            FontWeight="Bold" Click="btnOblicz_Click"/>
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Grid.Column="1" Header="Wyniki i Historia">
+                <StackPanel Margin="5">
+                    <TextBlock x:Name="txtNetto" Text="Wynagrodzenie netto: 0,00 PLN"
+                               FontSize="22" FontWeight="Bold" Foreground="Green"
+                               Margin="0,0,0,10"/>
+
+                    <GroupBox Header="Szczegóły Składek i Podatków">
+                        <StackPanel Margin="5">
+                            <TextBlock x:Name="txtZus" Text="Składki ZUS (społeczne): 0,00 PLN"/>
+                            <TextBlock x:Name="txtZdrowotna" Text="Składka zdrowotna: 0,00 PLN" Margin="0,3,0,0"/>
+                            <TextBlock x:Name="txtPit" Text="Zaliczka na podatek PIT: 0,00 PLN" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <GroupBox Header="Rejestr Wynagrodzeń" Margin="0,10,0,0">
+                        <DataGrid x:Name="dgRejestr" Height="220" AutoGenerateColumns="False"
+                                  IsReadOnly="True" CanUserAddRows="False">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Data" Binding="{Binding Data}" Width="*"/>
+                                <DataGridTextColumn Header="Kwota Brutto" Binding="{Binding KwotaBrutto}" Width="*"/>
+                                <DataGridTextColumn Header="Umowa" Binding="{Binding Umowa}" Width="*"/>
+                                <DataGridTextColumn Header="Netto" Binding="{Binding Netto}" Width="*"/>
+                                <DataGridTextColumn Header="Ulga" Binding="{Binding Ulga}" Width="60"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </GroupBox>
+                </StackPanel>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>

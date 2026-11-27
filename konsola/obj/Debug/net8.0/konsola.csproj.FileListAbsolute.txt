@@ -1,0 +1,17 @@
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.exe
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.deps.json
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.runtimeconfig.json
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.runtimeconfig.dev.json
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.dll
+C:\Users\wikto\source\repos\konsola\bin\Debug\net8.0\konsola.pdb
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.AssemblyInfoInputs.cache
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.AssemblyInfo.cs
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.csproj.CoreCompileInputs.cache
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.sourcelink.json
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.dll
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\refint\konsola.dll
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.pdb
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.genruntimeconfig.cache
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\ref\konsola.dll
+C:\Users\wikto\source\repos\konsola\obj\Debug\net8.0\konsola.csproj.Up2Date
